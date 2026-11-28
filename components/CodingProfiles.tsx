@@ -37,7 +37,7 @@ export default function CodingProfiles() {
           <div className="w-20 h-1.5 bg-gradient-to-r from-violet-500 to-cyan-400 rounded-full mt-3" />
         </div>
 
-        {/* Profiles Grid */}
+        {/* Profiles Grid with Luminous Dark Hover Transitions */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
           {codingProfiles.map((profile, idx) => {
             const Icon = iconMap[profile.iconName] || Code2;
@@ -47,7 +47,7 @@ export default function CodingProfiles() {
                 href={profile.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group rounded-3xl bg-white dark:bg-slate-900/40 border border-slate-200 dark:border-slate-800/80 p-6 sm:p-7 backdrop-blur-xl hover:border-violet-500/60 hover:bg-slate-50 dark:hover:bg-slate-900/70 transition-all duration-300 hover:shadow-2xl hover:shadow-violet-600/10 flex flex-col justify-between shadow-sm"
+                className="group rounded-3xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800/90 p-6 sm:p-7 backdrop-blur-xl hover:border-violet-500 dark:hover:border-violet-400 transition-all duration-350 hover:shadow-2xl dark:hover:shadow-[0_15px_35px_-5px_rgba(139,92,246,0.35)] hover:-translate-y-1.5 flex flex-col justify-between shadow-md"
               >
                 <div>
                   {/* Category & External Icon */}
@@ -55,12 +55,12 @@ export default function CodingProfiles() {
                     <span className="px-3 py-1 rounded-lg text-xs font-mono font-bold bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300">
                       {profile.category}
                     </span>
-                    <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-slate-950 dark:group-hover:text-white group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+                    <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-slate-950 dark:group-hover:text-cyan-400 group-hover:translate-x-1 group-hover:-translate-y-1 transition-all" />
                   </div>
 
                   {/* Platform Brand */}
                   <div className="flex items-center gap-3.5 mb-3.5">
-                    <div className="p-3 rounded-2xl bg-violet-500/10 border border-violet-500/20 text-violet-600 dark:text-violet-400 group-hover:scale-110 transition-transform shadow-sm">
+                    <div className="p-3 rounded-2xl bg-violet-500/10 dark:bg-violet-950/60 border border-violet-500/20 text-violet-600 dark:text-violet-400 group-hover:scale-110 group-hover:shadow-[0_0_15px_rgba(139,92,246,0.4)] transition-all shadow-sm">
                       <Icon className="w-5 h-5" />
                     </div>
                     <div>
@@ -73,13 +73,13 @@ export default function CodingProfiles() {
                     </div>
                   </div>
 
-                  <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
+                  <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5 font-medium">
                     {profile.description}
                   </p>
                 </div>
 
-                <div className="pt-4 border-t border-slate-200 dark:border-slate-800/60 flex items-center justify-between text-xs sm:text-sm font-mono text-slate-500">
-                  <span className="text-violet-600 dark:text-violet-400 font-bold">{profile.highlight}</span>
+                <div className="pt-4 border-t border-slate-200 dark:border-slate-800/80 flex items-center justify-between text-xs sm:text-sm font-mono text-slate-500 dark:text-slate-400">
+                  <span className="text-violet-600 dark:text-violet-400 font-bold group-hover:underline">{profile.highlight}</span>
                   <span className="text-slate-400 group-hover:text-slate-950 dark:group-hover:text-white transition-colors">&rarr;</span>
                 </div>
               </a>

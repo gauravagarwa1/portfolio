@@ -21,21 +21,21 @@ export default function Achievements() {
           <div className="w-20 h-1.5 bg-gradient-to-r from-amber-500 to-violet-500 rounded-full mt-3" />
         </div>
 
-        {/* Achievements Grid */}
+        {/* Achievements Grid with Luminous Hover & Transitions */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
           {achievements.map((item, idx) => (
             <div
               key={idx}
-              className="rounded-3xl bg-white dark:bg-slate-900/40 border border-slate-200 dark:border-slate-800/80 p-6 sm:p-7 backdrop-blur-xl hover:border-amber-500/50 transition-all duration-300 hover:shadow-2xl hover:shadow-amber-500/10 flex flex-col justify-between group shadow-sm"
+              className="rounded-3xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800/90 p-6 sm:p-7 backdrop-blur-xl hover:border-amber-500 dark:hover:border-amber-400 transition-all duration-350 hover:shadow-2xl dark:hover:shadow-[0_15px_35px_-5px_rgba(245,158,11,0.35)] hover:-translate-y-1.5 flex flex-col justify-between group shadow-md"
             >
               <div>
                 {/* Badge & Date */}
                 <div className="flex items-center justify-between gap-2 mb-4">
-                  <span className="px-3 py-1 rounded-lg text-xs font-mono font-bold bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/20 flex items-center gap-1.5">
+                  <span className="px-3 py-1 rounded-lg text-xs font-mono font-bold bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30 flex items-center gap-1.5 shadow-sm">
                     <Award className="w-4 h-4" />
                     {item.badge}
                   </span>
-                  <span className="text-xs font-mono text-slate-500 font-semibold">
+                  <span className="text-xs font-mono text-slate-500 dark:text-slate-400 font-bold">
                     {item.date}
                   </span>
                 </div>
@@ -50,14 +50,14 @@ export default function Achievements() {
                   {item.organization}
                 </div>
 
-                {/* Description with larger text */}
-                <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
+                {/* Description */}
+                <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5 font-medium">
                   {item.description}
                 </p>
               </div>
 
               {/* Verified Status */}
-              <div className="pt-4 border-t border-slate-200 dark:border-slate-800/60 flex items-center gap-1.5 text-xs font-mono text-emerald-600 dark:text-emerald-400 font-bold">
+              <div className="pt-4 border-t border-slate-200 dark:border-slate-800/80 flex items-center gap-1.5 text-xs font-mono text-emerald-600 dark:text-emerald-400 font-bold">
                 <CheckCircle2 className="w-4 h-4" />
                 <span>Verified Activity</span>
               </div>

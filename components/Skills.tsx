@@ -37,7 +37,7 @@ export default function Skills() {
   });
 
   return (
-    <section id="skills" className="py-20 md:py-28 relative bg-slate-100/50 dark:bg-slate-950/30 transition-colors">
+    <section id="skills" className="py-20 md:py-28 relative bg-slate-100/50 dark:bg-slate-950/40 transition-colors">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         
         {/* Section Header */}
@@ -55,16 +55,16 @@ export default function Skills() {
           <div className="w-20 h-1.5 bg-gradient-to-r from-cyan-400 to-violet-500 rounded-full mt-3" />
         </div>
 
-        {/* Filter Pills */}
+        {/* Filter Pills with clear active glowing state */}
         <div className="flex flex-wrap items-center gap-2 mb-10">
           {filterOptions.map((filter) => (
             <button
               key={filter}
               onClick={() => setSelectedFilter(filter)}
-              className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${
+              className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all duration-300 ${
                 selectedFilter === filter
-                  ? "bg-violet-600 text-white shadow-md shadow-violet-600/30 font-bold scale-105"
-                  : "bg-white dark:bg-slate-900/80 text-slate-600 dark:text-slate-400 hover:text-slate-950 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 shadow-sm"
+                  ? "bg-violet-600 text-white shadow-lg shadow-violet-600/40 dark:shadow-[0_0_20px_rgba(139,92,246,0.6)] scale-105 border border-violet-400"
+                  : "bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 hover:text-slate-950 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 shadow-sm"
               }`}
             >
               {filter}
@@ -79,35 +79,35 @@ export default function Skills() {
             return (
               <div
                 key={idx}
-                className="group relative rounded-3xl bg-white dark:bg-slate-900/40 border border-slate-200 dark:border-slate-800/80 p-6 sm:p-7 backdrop-blur-xl hover:border-violet-500/50 transition-all duration-300 hover:shadow-2xl hover:shadow-violet-600/10 flex flex-col justify-between"
+                className="group relative rounded-3xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800/90 p-6 sm:p-7 backdrop-blur-xl hover:border-violet-500 dark:hover:border-violet-400 transition-all duration-350 hover:shadow-2xl dark:hover:shadow-[0_15px_35px_-5px_rgba(139,92,246,0.35)] hover:-translate-y-1.5 flex flex-col justify-between shadow-md"
               >
                 <div>
                   {/* Category Title & Icon */}
                   <div className="flex items-center gap-3.5 mb-3.5">
-                    <div className="p-3 rounded-2xl bg-violet-500/10 border border-violet-500/20 text-violet-600 dark:text-violet-400 group-hover:scale-110 transition-transform shadow-sm">
+                    <div className="p-3 rounded-2xl bg-violet-500/10 dark:bg-violet-950/60 border border-violet-500/30 text-violet-600 dark:text-violet-400 group-hover:scale-110 group-hover:shadow-[0_0_15px_rgba(139,92,246,0.4)] transition-all shadow-sm">
                       <Icon className="w-5 h-5" />
                     </div>
                     <div>
-                      <h3 className="font-bold text-lg sm:text-xl text-slate-950 dark:text-white group-hover:text-violet-600 dark:group-hover:text-violet-300 transition-colors">
+                      <h3 className="font-extrabold text-lg sm:text-xl text-slate-950 dark:text-white group-hover:text-violet-600 dark:group-hover:text-violet-300 transition-colors">
                         {category.title}
                       </h3>
-                      <span className="text-xs font-mono text-slate-500">
+                      <span className="text-xs font-mono text-slate-500 dark:text-slate-400">
                         {category.skills.length} core competencies
                       </span>
                     </div>
                   </div>
 
                   {/* Category Description */}
-                  <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
+                  <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6 font-medium">
                     {category.description}
                   </p>
 
-                  {/* Skills Pills with slightly larger text */}
+                  {/* Skills Pills */}
                   <div className="flex flex-wrap gap-2">
                     {category.skills.map((skill, sIdx) => (
                       <span
                         key={sIdx}
-                        className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-200 hover:border-cyan-500/50 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors shadow-sm"
+                        className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-950/90 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-200 hover:border-cyan-400 dark:hover:border-cyan-400 hover:text-cyan-600 dark:hover:text-cyan-300 transition-all hover:scale-105 hover:shadow-[0_0_10px_rgba(6,182,212,0.3)] shadow-sm"
                       >
                         <span className="w-2 h-2 rounded-full bg-cyan-500" />
                         {skill.name}
@@ -117,7 +117,7 @@ export default function Skills() {
                 </div>
 
                 {/* Footer Indicator */}
-                <div className="pt-5 mt-6 border-t border-slate-200 dark:border-slate-800/60 flex items-center justify-between text-xs font-mono text-slate-500">
+                <div className="pt-5 mt-6 border-t border-slate-200 dark:border-slate-800/80 flex items-center justify-between text-xs font-mono text-slate-500 dark:text-slate-400 font-bold">
                   <span>Verified Project Application</span>
                   <Check className="w-4 h-4 text-emerald-500" />
                 </div>

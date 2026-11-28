@@ -21,16 +21,16 @@ export default function Experience() {
           <div className="w-20 h-1.5 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full mt-3" />
         </div>
 
-        {/* Experience Cards */}
+        {/* Experience Cards with Vivid Dark Mode Hover Transitions */}
         <div className="space-y-6">
           {experiences.map((exp, idx) => (
             <div
               key={idx}
-              className="rounded-3xl bg-white dark:bg-slate-900/40 border border-slate-200 dark:border-slate-800/80 p-6 sm:p-9 backdrop-blur-xl hover:border-blue-500/50 transition-all shadow-md hover:shadow-2xl"
+              className="rounded-3xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800/90 p-6 sm:p-9 backdrop-blur-xl hover:border-blue-500 dark:hover:border-blue-400 transition-all duration-350 hover:shadow-2xl dark:hover:shadow-[0_15px_35px_-5px_rgba(59,130,246,0.35)] hover:-translate-y-1.5 shadow-md"
             >
-              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-6 mb-6 border-b border-slate-200 dark:border-slate-800/70">
+              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-6 mb-6 border-b border-slate-200 dark:border-slate-800/80">
                 <div>
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-blue-500/10 text-blue-700 dark:text-blue-400 border border-blue-500/20 text-xs sm:text-sm font-mono font-bold mb-2">
+                  <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-lg bg-blue-500/15 text-blue-700 dark:text-blue-400 border border-blue-500/30 text-xs sm:text-sm font-mono font-bold mb-2 shadow-sm">
                     {exp.type}
                   </div>
                   <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-950 dark:text-white">
@@ -41,7 +41,7 @@ export default function Experience() {
                   </div>
                 </div>
 
-                <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm font-mono font-bold text-cyan-600 dark:text-cyan-400 self-start sm:self-center shadow-sm">
+                <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm font-mono font-bold text-cyan-600 dark:text-cyan-400 self-start sm:self-center shadow-sm">
                   <Calendar className="w-4 h-4" />
                   <span>{exp.duration}</span>
                 </div>
@@ -50,11 +50,11 @@ export default function Experience() {
               {/* Responsibilities list */}
               <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
                 <div className="md:col-span-8 space-y-3.5">
-                  <div className="text-xs font-mono uppercase tracking-wider text-slate-500 font-bold mb-2">
+                  <div className="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 font-bold mb-2">
                     Key Contributions & Practical Responsibilities
                   </div>
                   {exp.description.map((item, dIdx) => (
-                    <div key={dIdx} className="flex items-start gap-3.5 text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+                    <div key={dIdx} className="flex items-start gap-3.5 text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed font-medium">
                       <CheckCircle2 className="w-5 h-5 text-blue-500 shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </div>
@@ -62,8 +62,8 @@ export default function Experience() {
                 </div>
 
                 {/* Acquired Skills */}
-                <div className="md:col-span-4 p-6 rounded-2xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 shadow-sm">
-                  <div className="text-xs font-mono uppercase tracking-wider text-slate-500 font-bold mb-3.5 flex items-center gap-1.5">
+                <div className="md:col-span-4 p-6 rounded-2xl bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-800 shadow-sm transition-colors hover:border-blue-500/40">
+                  <div className="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 font-bold mb-3.5 flex items-center gap-1.5">
                     <TrendingUp className="w-4 h-4 text-blue-500" />
                     <span>Applied Proficiencies</span>
                   </div>
@@ -71,7 +71,7 @@ export default function Experience() {
                     {exp.skillsAcquired.map((skill, sIdx) => (
                       <span
                         key={sIdx}
-                        className="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 border border-slate-300 dark:border-slate-700/80 shadow-sm"
+                        className="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 border border-slate-300 dark:border-slate-700 hover:border-blue-400 hover:scale-105 transition-all shadow-sm"
                       >
                         {skill}
                       </span>

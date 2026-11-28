@@ -38,7 +38,7 @@ export default function ProjectDetailsPage({ params }: ProjectPageProps) {
   const nextProject = projects[(currentIndex + 1) % projects.length];
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-[#090d16] text-slate-900 dark:text-slate-100 bg-grid-pattern selection:bg-violet-600 selection:text-white transition-colors duration-300">
+    <div className="min-h-screen bg-slate-50 dark:bg-[#080c15] text-slate-900 dark:text-slate-100 selection:bg-violet-600 selection:text-white transition-colors duration-350">
       <Navbar />
 
       <main className="max-w-5xl mx-auto px-4 sm:px-6 pt-32 pb-24">
@@ -54,7 +54,7 @@ export default function ProjectDetailsPage({ params }: ProjectPageProps) {
 
         {/* Project Header */}
         <div className="mb-12">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-violet-500/10 border border-violet-500/20 text-xs sm:text-sm font-mono font-bold text-violet-600 dark:text-violet-400 mb-4 shadow-sm">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-violet-500/15 border border-violet-500/30 text-xs sm:text-sm font-mono font-bold text-violet-600 dark:text-violet-400 mb-4 shadow-sm">
             <Layers className="w-4 h-4" />
             <span>{project.category} Architecture</span>
           </div>
@@ -74,7 +74,7 @@ export default function ProjectDetailsPage({ params }: ProjectPageProps) {
                 href={project.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-xs sm:text-sm text-slate-900 dark:text-white bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-300 dark:border-slate-700/80 transition-all shadow-md active:scale-95"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-xs sm:text-sm text-slate-900 dark:text-white bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-300 dark:border-slate-700/80 hover:border-violet-500 transition-all shadow-md active:scale-95 hover:shadow-violet-500/20"
               >
                 <Github className="w-4 h-4" />
                 <span>View GitHub Repository</span>
@@ -85,7 +85,7 @@ export default function ProjectDetailsPage({ params }: ProjectPageProps) {
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-xs sm:text-sm text-white bg-violet-600 hover:bg-violet-500 transition-all shadow-md active:scale-95"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-xs sm:text-sm text-white bg-violet-600 hover:bg-violet-500 transition-all shadow-md active:scale-95 shadow-violet-600/30"
               >
                 <ExternalLink className="w-4 h-4" />
                 <span>Launch Live Demo</span>
@@ -106,7 +106,7 @@ export default function ProjectDetailsPage({ params }: ProjectPageProps) {
           <div className="lg:col-span-8 space-y-10">
             
             {/* The Problem Statement */}
-            <section className="rounded-3xl bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800/80 p-6 sm:p-8 backdrop-blur-xl shadow-md">
+            <section className="rounded-3xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800/90 p-6 sm:p-8 backdrop-blur-xl shadow-md dark-glow-card">
               <div className="flex items-center gap-3 mb-3.5">
                 <div className="p-2.5 rounded-xl bg-rose-500/10 border border-rose-500/20 text-rose-600 dark:text-rose-400 shadow-sm">
                   <Terminal className="w-5 h-5" />
@@ -119,7 +119,7 @@ export default function ProjectDetailsPage({ params }: ProjectPageProps) {
             </section>
 
             {/* Architecture Overview */}
-            <section className="rounded-3xl bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800/80 p-6 sm:p-8 backdrop-blur-xl shadow-md">
+            <section className="rounded-3xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800/90 p-6 sm:p-8 backdrop-blur-xl shadow-md dark-glow-card">
               <div className="flex items-center gap-3 mb-3.5">
                 <div className="p-2.5 rounded-xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-600 dark:text-cyan-400 shadow-sm">
                   <Cpu className="w-5 h-5" />
@@ -138,9 +138,9 @@ export default function ProjectDetailsPage({ params }: ProjectPageProps) {
                 {project.systemFlow.map((step, sIdx) => (
                   <div
                     key={sIdx}
-                    className="flex items-start gap-3.5 p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 text-sm text-slate-800 dark:text-slate-300 shadow-sm"
+                    className="flex items-start gap-3.5 p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-800 text-sm text-slate-800 dark:text-slate-300 shadow-sm transition-all hover:border-violet-500/50"
                   >
-                    <span className="w-6 h-6 rounded-full bg-violet-600/20 text-violet-700 dark:text-violet-300 border border-violet-500/40 text-xs font-mono font-bold flex items-center justify-center shrink-0 mt-0.5">
+                    <span className="w-6 h-6 rounded-full bg-violet-600/25 text-violet-700 dark:text-violet-300 border border-violet-500/40 text-xs font-mono font-bold flex items-center justify-center shrink-0 mt-0.5">
                       {sIdx + 1}
                     </span>
                     <span>{step}</span>
@@ -150,7 +150,7 @@ export default function ProjectDetailsPage({ params }: ProjectPageProps) {
             </section>
 
             {/* Complete Key Features */}
-            <section className="rounded-3xl bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800/80 p-6 sm:p-8 backdrop-blur-xl shadow-md">
+            <section className="rounded-3xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800/90 p-6 sm:p-8 backdrop-blur-xl shadow-md dark-glow-card">
               <div className="flex items-center gap-3 mb-5">
                 <div className="p-2.5 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-600 dark:text-emerald-400 shadow-sm">
                   <CheckCircle2 className="w-5 h-5" />
@@ -162,7 +162,7 @@ export default function ProjectDetailsPage({ params }: ProjectPageProps) {
                 {project.keyFeatures.map((feature, fIdx) => (
                   <div
                     key={fIdx}
-                    className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800/90 flex items-start gap-3 text-xs sm:text-sm text-slate-800 dark:text-slate-200 shadow-sm"
+                    className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800/90 flex items-start gap-3 text-xs sm:text-sm text-slate-800 dark:text-slate-200 shadow-sm hover:border-emerald-500/50 transition-colors"
                   >
                     <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
                     <span>{feature}</span>
@@ -177,7 +177,7 @@ export default function ProjectDetailsPage({ params }: ProjectPageProps) {
           <div className="lg:col-span-4 space-y-6">
             
             {/* Tech Stack Card */}
-            <div className="rounded-3xl bg-white dark:bg-slate-950/80 border border-slate-200 dark:border-slate-800 p-6 sm:p-7 backdrop-blur-xl shadow-md">
+            <div className="rounded-3xl bg-white dark:bg-slate-950/90 border border-slate-200 dark:border-slate-800 p-6 sm:p-7 backdrop-blur-xl shadow-md dark-glow-card">
               <h3 className="text-xs font-mono uppercase tracking-wider text-slate-500 font-bold mb-4 flex items-center gap-2">
                 <Layers className="w-4 h-4 text-violet-500" />
                 <span>Technologies Used</span>
@@ -186,7 +186,7 @@ export default function ProjectDetailsPage({ params }: ProjectPageProps) {
                 {project.technologies.map((tech, idx) => (
                   <span
                     key={idx}
-                    className="px-3.5 py-1.5 rounded-xl text-xs font-mono font-bold bg-slate-100 dark:bg-slate-900 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700/80 shadow-sm"
+                    className="px-3.5 py-1.5 rounded-xl text-xs font-mono font-bold bg-slate-100 dark:bg-slate-900 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700/80 shadow-sm hover:border-cyan-500/60 transition-colors"
                   >
                     {tech}
                   </span>
@@ -195,7 +195,7 @@ export default function ProjectDetailsPage({ params }: ProjectPageProps) {
             </div>
 
             {/* Key Technical Takeaways */}
-            <div className="rounded-3xl bg-white dark:bg-slate-950/80 border border-slate-200 dark:border-slate-800 p-6 sm:p-7 backdrop-blur-xl shadow-md">
+            <div className="rounded-3xl bg-white dark:bg-slate-950/90 border border-slate-200 dark:border-slate-800 p-6 sm:p-7 backdrop-blur-xl shadow-md dark-glow-card">
               <h3 className="text-xs font-mono uppercase tracking-wider text-slate-500 font-bold mb-4 flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-cyan-600 dark:text-cyan-400" />
                 <span>Engineering Takeaways</span>
@@ -211,13 +211,13 @@ export default function ProjectDetailsPage({ params }: ProjectPageProps) {
             </div>
 
             {/* Project Pagination */}
-            <div className="rounded-3xl bg-white dark:bg-slate-900/40 border border-slate-200 dark:border-slate-800 p-5 space-y-3 shadow-md">
+            <div className="rounded-3xl bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 p-5 space-y-3 shadow-md">
               <div className="text-xs font-mono uppercase text-slate-500 tracking-wider font-bold">
                 Explore Next Project
               </div>
               <Link
                 href={`/projects/${nextProject.slug}`}
-                className="group flex items-center justify-between p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-800 hover:border-violet-500/60 transition-colors shadow-sm"
+                className="group flex items-center justify-between p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-950/90 border border-slate-200 dark:border-slate-800 hover:border-violet-500/80 hover:shadow-lg hover:shadow-violet-600/20 transition-all shadow-sm"
               >
                 <div className="min-w-0 pr-2">
                   <div className="text-[11px] font-mono text-slate-500">Next</div>

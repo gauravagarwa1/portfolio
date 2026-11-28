@@ -27,12 +27,12 @@ export default function Education() {
             <div key={idx} className="relative group">
               
               {/* Timeline Indicator Dot */}
-              <div className="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-white dark:bg-slate-950 border-2 border-emerald-500 group-hover:scale-125 transition-transform" />
+              <div className="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-white dark:bg-slate-950 border-2 border-emerald-500 group-hover:scale-125 group-hover:shadow-[0_0_12px_rgba(16,185,129,0.8)] transition-all" />
 
-              <div className="rounded-3xl bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800/80 p-6 sm:p-8 backdrop-blur-xl hover:border-emerald-500/50 transition-all shadow-md hover:shadow-xl">
+              <div className="rounded-3xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800/90 p-6 sm:p-8 backdrop-blur-xl hover:border-emerald-500 dark:hover:border-emerald-400 transition-all duration-350 hover:shadow-2xl dark:hover:shadow-[0_15px_35px_-5px_rgba(16,185,129,0.3)] hover:-translate-y-1 shadow-md">
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
                   <div>
-                    <span className="inline-block px-3 py-1 rounded-md text-xs sm:text-sm font-mono font-bold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 mb-2">
+                    <span className="inline-block px-3 py-1 rounded-md text-xs sm:text-sm font-mono font-bold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30 mb-2 shadow-sm">
                       {edu.status}
                     </span>
                     <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-950 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-300 transition-colors">
@@ -53,7 +53,7 @@ export default function Education() {
                       {edu.location}
                     </span>
                     {edu.grade && (
-                      <span className="inline-flex items-center gap-1 font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-lg border border-emerald-500/20 mt-1 text-xs sm:text-sm">
+                      <span className="inline-flex items-center gap-1 font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-500/15 px-2.5 py-1 rounded-lg border border-emerald-500/30 mt-1 text-xs sm:text-sm shadow-sm">
                         <Award className="w-4 h-4" />
                         {edu.grade}
                       </span>
@@ -61,9 +61,9 @@ export default function Education() {
                   </div>
                 </div>
 
-                <div className="space-y-2.5 pt-4 border-t border-slate-200 dark:border-slate-800/70">
+                <div className="space-y-2.5 pt-4 border-t border-slate-200 dark:border-slate-800/80">
                   {edu.highlights.map((item, hIdx) => (
-                    <p key={hIdx} className="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed flex items-start gap-3">
+                    <p key={hIdx} className="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed flex items-start gap-3 font-medium">
                       <span className="w-2 h-2 rounded-full bg-emerald-500 shrink-0 mt-2" />
                       <span>{item}</span>
                     </p>

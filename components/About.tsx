@@ -4,8 +4,7 @@ import {
   Briefcase, 
   CheckCircle, 
   Building2, 
-  Compass, 
-  Sparkles 
+  Compass
 } from "lucide-react";
 
 export default function About() {
@@ -76,38 +75,38 @@ export default function About() {
         {/* Content Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           
-          {/* Main Narrative with enhanced typography */}
-          <div className="lg:col-span-7 space-y-5 text-slate-700 dark:text-slate-300 text-base sm:text-lg leading-relaxed">
-            <p className="p-5 rounded-2xl bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800/80 shadow-md">
-              I&apos;m an <strong className="text-slate-950 dark:text-white font-bold">MCA student at Alliance University, Bengaluru (Class of 2026)</strong>, with a strong interest in software development, backend engineering, and full-stack application development.
+          {/* Main Narrative */}
+          <div className="lg:col-span-7 space-y-5 text-slate-700 dark:text-slate-300 text-base sm:text-lg leading-relaxed font-medium">
+            <p className="p-5 rounded-3xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800/90 shadow-md transition-all hover:border-violet-500/50 hover:shadow-lg dark:hover:shadow-[0_0_20px_rgba(139,92,246,0.2)]">
+              I&apos;m an <strong className="text-slate-950 dark:text-white font-extrabold">MCA student at Alliance University, Bengaluru (Class of 2026)</strong>, with a strong interest in software development, backend engineering, and full-stack application development.
             </p>
 
             <p>
-              I enjoy building practical applications that solve real-world problems. Through my projects, I have gained hands-on experience with <span className="text-slate-950 dark:text-slate-100 font-semibold">Java, Python, JavaScript, Node.js, databases, REST APIs, and web technologies</span>.
+              I enjoy building practical applications that solve real-world problems. Through my projects, I have gained hands-on experience with <span className="text-slate-950 dark:text-slate-100 font-bold">Java, Python, JavaScript, Node.js, databases, REST APIs, and web technologies</span>.
             </p>
 
             <p>
-              I have worked on applications involving <strong className="text-slate-950 dark:text-slate-100 font-semibold">disaster relief coordination</strong>, <strong className="text-slate-950 dark:text-slate-100 font-semibold">verified information discovery</strong>, <strong className="text-slate-950 dark:text-slate-100 font-semibold">educational analytics</strong>, and <strong className="text-slate-950 dark:text-slate-100 font-semibold">face-recognition-based attendance</strong>.
+              I have worked on applications involving <strong className="text-slate-950 dark:text-slate-100 font-bold">disaster relief coordination</strong>, <strong className="text-slate-950 dark:text-slate-100 font-bold">verified information discovery</strong>, <strong className="text-slate-950 dark:text-slate-100 font-bold">educational analytics</strong>, and <strong className="text-slate-950 dark:text-slate-100 font-bold">face-recognition-based attendance</strong>.
             </p>
 
             <p>
-              Alongside my technical learning, my experience in <span className="text-slate-900 dark:text-slate-200 font-medium">accounting support and family business operations</span> has helped me develop problem-solving, communication, responsibility, and business understanding.
+              Alongside my technical learning, my experience in <span className="text-slate-900 dark:text-slate-200 font-semibold">accounting support and family business operations</span> has helped me develop problem-solving, communication, responsibility, and business understanding.
             </p>
 
-            <p className="text-violet-600 dark:text-violet-400 font-semibold text-lg">
+            <p className="text-violet-600 dark:text-violet-400 font-bold text-lg">
               I&apos;m currently looking for opportunities to contribute to software development teams, learn from experienced engineers, and build reliable software products.
             </p>
           </div>
 
           {/* Compact Information Panel */}
           <div className="lg:col-span-5 w-full">
-            <div className="rounded-3xl bg-white/95 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-800/90 p-6 sm:p-7 backdrop-blur-xl shadow-xl shadow-slate-950/5 dark:shadow-black/40">
-              <div className="flex items-center justify-between pb-4 mb-5 border-b border-slate-200 dark:border-slate-800">
-                <span className="text-xs sm:text-sm font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">
+            <div className="rounded-3xl bg-white/95 dark:bg-slate-950/90 border border-slate-200 dark:border-slate-800/90 p-6 sm:p-7 backdrop-blur-xl shadow-xl shadow-slate-950/5 dark:shadow-[0_0_30px_rgba(0,0,0,0.7)] transition-all hover:border-violet-500/50">
+              <div className="flex items-center justify-between pb-4 mb-5 border-b border-slate-200 dark:border-slate-800/80">
+                <span className="text-xs sm:text-sm font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 font-bold">
                   Quick Profile Overview
                 </span>
-                <span className="flex items-center gap-1.5 text-xs sm:text-sm font-mono text-emerald-600 dark:text-emerald-400 font-semibold">
-                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
+                <span className="flex items-center gap-1.5 text-xs sm:text-sm font-mono text-emerald-600 dark:text-emerald-400 font-bold">
+                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse shadow-[0_0_8px_rgba(16,185,129,0.8)]" />
                   Active Candidate
                 </span>
               </div>
@@ -118,16 +117,16 @@ export default function About() {
                   return (
                     <div
                       key={idx}
-                      className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800/80 flex items-start gap-3.5 hover:border-violet-500/40 transition-colors shadow-sm"
+                      className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800 flex items-start gap-3.5 hover:border-violet-500/50 dark:hover:border-violet-400/60 dark:hover:shadow-[0_0_15px_rgba(139,92,246,0.25)] hover:-translate-y-0.5 transition-all shadow-sm"
                     >
-                      <div className={`p-2.5 rounded-xl ${item.bg} ${item.border} border shrink-0 mt-0.5`}>
+                      <div className={`p-2.5 rounded-xl ${item.bg} ${item.border} border shrink-0 mt-0.5 shadow-sm`}>
                         <Icon className={`w-4 h-4 ${item.color}`} />
                       </div>
                       <div className="min-w-0">
-                        <div className="text-xs font-mono text-slate-500 dark:text-slate-400 uppercase tracking-wider">
+                        <div className="text-xs font-mono text-slate-500 dark:text-slate-400 uppercase tracking-wider font-semibold">
                           {item.label}
                         </div>
-                        <div className="text-sm sm:text-base font-bold text-slate-950 dark:text-white truncate">
+                        <div className="text-sm sm:text-base font-extrabold text-slate-950 dark:text-white truncate">
                           {item.value}
                         </div>
                         <div className="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
