@@ -10,8 +10,7 @@ import {
   Wrench, 
   Check, 
   Code2, 
-  Terminal,
-  Sparkles
+  Terminal
 } from "lucide-react";
 
 export default function Skills() {
@@ -38,22 +37,22 @@ export default function Skills() {
   });
 
   return (
-    <section id="skills" className="py-20 md:py-28 relative bg-slate-950/30">
+    <section id="skills" className="py-20 md:py-28 relative bg-slate-100/50 dark:bg-slate-950/30 transition-colors">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         
         {/* Section Header */}
         <div className="flex flex-col items-start mb-10">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/20 text-xs font-mono text-cyan-400 mb-3">
-            <Terminal className="w-3.5 h-3.5" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-cyan-500/10 border border-cyan-500/20 text-xs sm:text-sm font-mono text-cyan-600 dark:text-cyan-400 mb-3 shadow-sm">
+            <Terminal className="w-4 h-4" />
             <span>TECHNICAL CAPABILITIES</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-950 dark:text-white">
             Technical Skills
           </h2>
-          <p className="text-slate-400 text-sm sm:text-base mt-2 max-w-2xl">
+          <p className="text-slate-600 dark:text-slate-400 text-base sm:text-lg mt-2 max-w-2xl">
             Core competencies across backend engineering, web development, data persistence, and foundational computer science principles.
           </p>
-          <div className="w-16 h-1 bg-gradient-to-r from-cyan-400 to-violet-500 rounded-full mt-3" />
+          <div className="w-20 h-1.5 bg-gradient-to-r from-cyan-400 to-violet-500 rounded-full mt-3" />
         </div>
 
         {/* Filter Pills */}
@@ -62,10 +61,10 @@ export default function Skills() {
             <button
               key={filter}
               onClick={() => setSelectedFilter(filter)}
-              className={`px-4 py-1.5 rounded-lg text-xs font-medium transition-all ${
+              className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${
                 selectedFilter === filter
-                  ? "bg-violet-600 text-white shadow-md shadow-violet-600/30 font-semibold"
-                  : "bg-slate-900/80 text-slate-400 hover:text-slate-200 hover:bg-slate-800 border border-slate-800"
+                  ? "bg-violet-600 text-white shadow-md shadow-violet-600/30 font-bold scale-105"
+                  : "bg-white dark:bg-slate-900/80 text-slate-600 dark:text-slate-400 hover:text-slate-950 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 shadow-sm"
               }`}
             >
               {filter}
@@ -74,43 +73,43 @@ export default function Skills() {
         </div>
 
         {/* Skill Category Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
           {filteredCategories.map((category, idx) => {
             const Icon = categoryIcons[category.title] || Code2;
             return (
               <div
                 key={idx}
-                className="group relative rounded-2xl bg-slate-900/40 border border-slate-800/80 p-6 backdrop-blur-xl hover:border-violet-500/40 transition-all duration-300 hover:shadow-xl hover:shadow-violet-600/5 flex flex-col justify-between"
+                className="group relative rounded-3xl bg-white dark:bg-slate-900/40 border border-slate-200 dark:border-slate-800/80 p-6 sm:p-7 backdrop-blur-xl hover:border-violet-500/50 transition-all duration-300 hover:shadow-2xl hover:shadow-violet-600/10 flex flex-col justify-between"
               >
                 <div>
                   {/* Category Title & Icon */}
-                  <div className="flex items-center gap-3 mb-3">
-                    <div className="p-2.5 rounded-xl bg-violet-500/10 border border-violet-500/20 text-violet-400 group-hover:scale-105 transition-transform">
+                  <div className="flex items-center gap-3.5 mb-3.5">
+                    <div className="p-3 rounded-2xl bg-violet-500/10 border border-violet-500/20 text-violet-600 dark:text-violet-400 group-hover:scale-110 transition-transform shadow-sm">
                       <Icon className="w-5 h-5" />
                     </div>
                     <div>
-                      <h3 className="font-semibold text-base text-white group-hover:text-violet-300 transition-colors">
+                      <h3 className="font-bold text-lg sm:text-xl text-slate-950 dark:text-white group-hover:text-violet-600 dark:group-hover:text-violet-300 transition-colors">
                         {category.title}
                       </h3>
-                      <span className="text-[11px] font-mono text-slate-400">
+                      <span className="text-xs font-mono text-slate-500">
                         {category.skills.length} core competencies
                       </span>
                     </div>
                   </div>
 
                   {/* Category Description */}
-                  <p className="text-xs text-slate-400 leading-relaxed mb-5">
+                  <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
                     {category.description}
                   </p>
 
-                  {/* Skills Pills */}
+                  {/* Skills Pills with slightly larger text */}
                   <div className="flex flex-wrap gap-2">
                     {category.skills.map((skill, sIdx) => (
                       <span
                         key={sIdx}
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-950/80 border border-slate-800 text-xs font-medium text-slate-200 hover:border-cyan-500/50 hover:text-cyan-300 hover:bg-slate-900 transition-colors"
+                        className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-200 hover:border-cyan-500/50 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors shadow-sm"
                       >
-                        <span className="w-1.5 h-1.5 rounded-full bg-cyan-400/80" />
+                        <span className="w-2 h-2 rounded-full bg-cyan-500" />
                         {skill.name}
                       </span>
                     ))}
@@ -118,9 +117,9 @@ export default function Skills() {
                 </div>
 
                 {/* Footer Indicator */}
-                <div className="pt-5 mt-5 border-t border-slate-800/60 flex items-center justify-between text-[11px] text-slate-400 font-mono">
+                <div className="pt-5 mt-6 border-t border-slate-200 dark:border-slate-800/60 flex items-center justify-between text-xs font-mono text-slate-500">
                   <span>Verified Project Application</span>
-                  <Check className="w-3.5 h-3.5 text-emerald-400" />
+                  <Check className="w-4 h-4 text-emerald-500" />
                 </div>
               </div>
             );

@@ -15,7 +15,7 @@ export const educationList: Education[] = [
     field: "Computer Applications & Software Engineering",
     institution: "Alliance University",
     location: "Bengaluru, Karnataka",
-    duration: "2024 – Present",
+    duration: "2026 (Currently Pursuing)",
     status: "Currently Pursuing",
     highlights: [
       "Focusing on advanced software engineering, backend architecture, scalable databases, and enterprise systems.",
