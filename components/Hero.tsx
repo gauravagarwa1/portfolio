@@ -85,7 +85,6 @@ export default function Hero() {
     },
   ];
 
-  // Auto-cycle through domains subtly
   useEffect(() => {
     const timer = setInterval(() => {
       setActiveDomainIdx((prev) => (prev + 1) % domains.length);
@@ -103,21 +102,21 @@ export default function Hero() {
   const DomainIcon = currentDomain.icon;
 
   return (
-    <section id="home" className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
+    <section id="home" className="relative pt-28 pb-14 md:pt-36 md:pb-20 overflow-hidden">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           
           {/* Left Column: Headline, Bio & Action Buttons */}
           <div className="lg:col-span-7 flex flex-col items-start text-left">
             
             {/* Status Badge */}
-            <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-violet-500/40 text-xs sm:text-sm text-slate-800 dark:text-slate-200 font-mono mb-6 shadow-sm dark:shadow-[0_0_15px_rgba(139,92,246,0.2)]">
-              <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping" />
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-violet-500/40 text-xs sm:text-sm text-slate-800 dark:text-slate-200 font-mono mb-4 shadow-sm dark:shadow-[0_0_15px_rgba(139,92,246,0.2)]">
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
               <span className="font-semibold">Available for Entry-Level Opportunities & Internships</span>
             </div>
 
-            {/* Main Headline */}
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.12] mb-6">
+            {/* Main Headline with balanced line height */}
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.12] mb-4">
               Building{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-violet-600 via-purple-600 to-indigo-600 dark:from-violet-400 dark:via-fuchsia-300 dark:to-cyan-300">
                 Scalable Solutions
@@ -126,44 +125,44 @@ export default function Hero() {
             </h1>
 
             {/* Subheading */}
-            <p className="text-lg sm:text-xl text-slate-600 dark:text-slate-300 leading-relaxed mb-6 max-w-2xl">
+            <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed mb-5 max-w-2xl">
               I&apos;m <span className="text-slate-900 dark:text-white font-bold">Gaurav Agarwal</span>, an aspiring software developer passionate about backend engineering, full-stack development, and building practical technology solutions.
             </p>
 
-            {/* Key Focus Tags */}
-            <div className="flex flex-wrap gap-2.5 mb-8">
-              <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 shadow-sm transition-all hover:-translate-y-0.5 hover:border-violet-400">
-                <Code2 className="w-4 h-4 text-violet-600 dark:text-violet-400" />
+            {/* Key Focus Tags with clean compact spacing */}
+            <div className="flex flex-wrap gap-2 mb-6">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 shadow-sm transition-all hover:-translate-y-0.5 hover:border-violet-400">
+                <Code2 className="w-3.5 h-3.5 text-violet-600 dark:text-violet-400" />
                 Software Developer
               </span>
-              <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 shadow-sm transition-all hover:-translate-y-0.5 hover:border-sky-400">
-                <Server className="w-4 h-4 text-sky-600 dark:text-cyan-400" />
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 shadow-sm transition-all hover:-translate-y-0.5 hover:border-sky-400">
+                <Server className="w-3.5 h-3.5 text-sky-600 dark:text-cyan-400" />
                 Backend Development
               </span>
-              <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 shadow-sm transition-all hover:-translate-y-0.5 hover:border-purple-400">
-                <Layers className="w-4 h-4 text-purple-600 dark:text-purple-400" />
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 shadow-sm transition-all hover:-translate-y-0.5 hover:border-purple-400">
+                <Layers className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400" />
                 Full-Stack Development
               </span>
-              <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 shadow-sm transition-all hover:-translate-y-0.5 hover:border-amber-400">
-                <Sparkles className="w-4 h-4 text-amber-600 dark:text-amber-400" />
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 shadow-sm transition-all hover:-translate-y-0.5 hover:border-amber-400">
+                <Sparkles className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
                 Python & Java
               </span>
             </div>
 
             {/* Primary Action Buttons */}
-            <div className="flex flex-wrap items-center gap-4 mb-8">
+            <div className="flex flex-wrap items-center gap-3.5 mb-6">
               <a
                 href="#projects"
-                className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl font-bold text-sm sm:text-base text-white bg-gradient-to-r from-violet-600 via-purple-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 transition-all shadow-md shadow-violet-600/20 hover:shadow-xl hover:shadow-violet-600/30 hover:-translate-y-0.5 active:scale-95 group"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm sm:text-base text-white bg-gradient-to-r from-violet-600 via-purple-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 transition-all shadow-md shadow-violet-600/20 hover:shadow-xl hover:shadow-violet-600/30 hover:-translate-y-0.5 active:scale-95 group"
               >
                 <span>Explore My Projects</span>
-                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1.5" />
+                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
               </a>
 
               <a
                 href="/Gaurav_Agarwal_Resume.pdf"
                 download="Gaurav_Agarwal_Resume.pdf"
-                className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl font-bold text-sm sm:text-base text-slate-800 dark:text-slate-100 bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-violet-500 transition-all shadow-sm hover:shadow-md hover:-translate-y-0.5 active:scale-95"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm sm:text-base text-slate-800 dark:text-slate-100 bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-violet-500 transition-all shadow-sm hover:shadow-md hover:-translate-y-0.5 active:scale-95"
               >
                 <Download className="w-4 h-4 text-violet-600 dark:text-violet-400" />
                 <span>Download Resume</span>
@@ -178,15 +177,15 @@ export default function Hero() {
             </div>
 
             {/* Social & Contact Direct Links */}
-            <div className="flex items-center gap-4 pt-4 border-t border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 text-sm sm:text-base">
-              <span className="font-mono text-xs uppercase tracking-wider text-slate-500">Profiles:</span>
+            <div className="flex items-center gap-3.5 pt-3.5 border-t border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 text-xs sm:text-sm">
+              <span className="font-mono uppercase tracking-wider text-slate-400 font-bold">Profiles:</span>
               <a
                 href="https://github.com/gauravagarwa1"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-1.5 hover:text-slate-900 dark:hover:text-cyan-400 transition-colors font-medium"
               >
-                <Github className="w-4 h-4" />
+                <Github className="w-3.5 h-3.5" />
                 <span>GitHub</span>
               </a>
               <span className="text-slate-300 dark:text-slate-600">&bull;</span>
@@ -196,7 +195,7 @@ export default function Hero() {
                 rel="noopener noreferrer"
                 className="flex items-center gap-1.5 hover:text-[#0a66c2] transition-colors font-medium"
               >
-                <Linkedin className="w-4 h-4" />
+                <Linkedin className="w-3.5 h-3.5" />
                 <span>LinkedIn</span>
               </a>
               <span className="text-slate-300 dark:text-slate-600">&bull;</span>
@@ -205,55 +204,53 @@ export default function Hero() {
                 className="flex items-center gap-1.5 hover:text-violet-600 dark:hover:text-cyan-400 transition-colors font-medium"
                 title="Click to copy email address"
               >
-                {copied ? <Check className="w-4 h-4 text-emerald-600" /> : <Mail className="w-4 h-4" />}
+                {copied ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Mail className="w-3.5 h-3.5" />}
                 <span>{copied ? "Copied!" : "gaurav05gopi@gmail.com"}</span>
               </button>
             </div>
           </div>
 
-          {/* Right Column: High-Impact Developer Profile & Domain Showcase */}
+          {/* Right Column: Developer Profile & Domain Showcase */}
           <div className="lg:col-span-5 w-full">
-            <div className="relative rounded-3xl bg-white dark:bg-[#111827]/90 border border-slate-200/90 dark:border-slate-800 shadow-[0_10px_30px_-5px_rgba(0,0,0,0.06)] dark:shadow-2xl overflow-hidden backdrop-blur-2xl transition-all duration-350 hover:border-violet-400 p-6 sm:p-7">
+            <div className="relative rounded-3xl bg-white dark:bg-[#111827]/90 border border-slate-200/90 dark:border-slate-800 shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:shadow-2xl overflow-hidden backdrop-blur-2xl transition-all duration-350 hover:border-violet-400 p-5 sm:p-6">
               
               {/* Profile Header Visual */}
-              <div className="flex items-center gap-4 pb-6 mb-6 border-b border-slate-100 dark:border-slate-800">
+              <div className="flex items-center gap-3.5 pb-4 mb-4 border-b border-slate-100 dark:border-slate-800">
                 <div className="relative">
-                  <div className="w-16 h-16 rounded-2xl bg-gradient-to-tr from-violet-500 via-fuchsia-500 to-sky-400 p-[2.5px] animate-spin-slow shadow-md">
-                    <div className="w-full h-full bg-white dark:bg-slate-950 rounded-[13px]" />
+                  <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-violet-500 via-fuchsia-500 to-sky-400 p-[2px] animate-spin-slow shadow-sm">
+                    <div className="w-full h-full bg-white dark:bg-slate-950 rounded-[14px]" />
                   </div>
-                  <div className="absolute inset-0 flex items-center justify-center font-mono font-black text-xl text-transparent bg-clip-text bg-gradient-to-tr from-violet-600 to-sky-500 dark:from-violet-400 dark:to-cyan-300">
+                  <div className="absolute inset-0 flex items-center justify-center font-mono font-black text-lg text-transparent bg-clip-text bg-gradient-to-tr from-violet-600 to-sky-500 dark:from-violet-400 dark:to-cyan-300">
                     GA
                   </div>
-                  <span className="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-emerald-500 border-2 border-white dark:border-slate-950 flex items-center justify-center shadow-sm">
+                  <span className="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 rounded-full bg-emerald-500 border-2 border-white dark:border-slate-950 flex items-center justify-center shadow-xs">
                     <span className="w-1.5 h-1.5 rounded-full bg-white animate-ping" />
                   </span>
                 </div>
 
                 <div className="min-w-0">
-                  <div className="flex items-center gap-2">
-                    <h3 className="text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-                      Gaurav Agarwal
-                    </h3>
-                  </div>
-                  <div className="text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 flex items-center gap-1.5 mt-0.5">
-                    <GraduationCap className="w-4 h-4 text-violet-600 dark:text-violet-400 shrink-0" />
+                  <h3 className="text-lg font-extrabold text-slate-900 dark:text-white tracking-tight">
+                    Gaurav Agarwal
+                  </h3>
+                  <div className="text-xs font-semibold text-slate-600 dark:text-slate-300 flex items-center gap-1.5 mt-0.5">
+                    <GraduationCap className="w-3.5 h-3.5 text-violet-600 dark:text-violet-400 shrink-0" />
                     <span>MCA &bull; Alliance University (2026)</span>
                   </div>
-                  <div className="text-xs font-mono font-semibold text-sky-600 dark:text-cyan-400 flex items-center gap-1.5 mt-0.5">
-                    <MapPin className="w-3.5 h-3.5" />
+                  <div className="text-[11px] font-mono font-semibold text-sky-600 dark:text-cyan-400 flex items-center gap-1 mt-0.5">
+                    <MapPin className="w-3 h-3" />
                     <span>Bengaluru, India</span>
                   </div>
                 </div>
               </div>
 
               {/* Domain Category Selector Tabs */}
-              <div className="mb-4">
-                <div className="flex items-center justify-between mb-3">
-                  <span className="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 font-bold flex items-center gap-1.5">
+              <div className="mb-3.5">
+                <div className="flex items-center justify-between mb-2.5">
+                  <span className="text-[11px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 font-bold flex items-center gap-1.5">
                     <Activity className="w-3.5 h-3.5 text-violet-600 dark:text-violet-400" />
                     <span>Core Engineering Domains</span>
                   </span>
-                  <span className="text-[11px] font-mono font-bold text-violet-600 dark:text-violet-400">
+                  <span className="text-[10px] font-mono font-bold text-violet-600 dark:text-violet-400">
                     0{activeDomainIdx + 1} / 0{domains.length}
                   </span>
                 </div>
@@ -266,14 +263,14 @@ export default function Hero() {
                       <button
                         key={dom.id}
                         onClick={() => setActiveDomainIdx(idx)}
-                        className={`flex flex-col items-center justify-center py-2 px-1 rounded-lg text-xs font-bold transition-all duration-300 ${
+                        className={`flex flex-col items-center justify-center py-1.5 px-1 rounded-lg text-xs font-bold transition-all duration-300 ${
                           isActive
-                            ? "bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm border border-slate-200 dark:border-slate-700 scale-105"
+                            ? "bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-xs border border-slate-200 dark:border-slate-700 scale-102"
                             : "text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 hover:bg-slate-200/50 dark:hover:bg-slate-800/40"
                         }`}
                         title={dom.name}
                       >
-                        <TabIcon className={`w-4 h-4 mb-1 transition-transform ${isActive ? dom.color + " scale-110" : ""}`} />
+                        <TabIcon className={`w-3.5 h-3.5 mb-0.5 transition-transform ${isActive ? dom.color + " scale-105" : ""}`} />
                         <span className="text-[10px] font-mono truncate w-full text-center">
                           {dom.id}
                         </span>
@@ -284,33 +281,31 @@ export default function Hero() {
               </div>
 
               {/* Active Domain Feature Card */}
-              <div className={`rounded-2xl p-5 border ${currentDomain.borderColor} ${currentDomain.accentBg} transition-all duration-350 shadow-sm`}>
-                <div className="flex items-start justify-between gap-3 mb-2">
-                  <div className="flex items-center gap-2.5">
-                    <div className="p-2.5 rounded-xl bg-white dark:bg-slate-900 shadow-sm border border-slate-200 dark:border-slate-700">
-                      <DomainIcon className={`w-5 h-5 ${currentDomain.color}`} />
-                    </div>
-                    <div>
-                      <h4 className="text-base font-extrabold text-slate-900 dark:text-white">
-                        {currentDomain.name}
-                      </h4>
-                      <span className="text-xs font-medium text-slate-600 dark:text-slate-400">
-                        {currentDomain.metrics}
-                      </span>
-                    </div>
+              <div className={`rounded-2xl p-4 border ${currentDomain.borderColor} ${currentDomain.accentBg} transition-all duration-350 shadow-xs`}>
+                <div className="flex items-center gap-2.5 mb-1.5">
+                  <div className="p-2 rounded-xl bg-white dark:bg-slate-900 shadow-xs border border-slate-200 dark:border-slate-700">
+                    <DomainIcon className={`w-4 h-4 ${currentDomain.color}`} />
+                  </div>
+                  <div>
+                    <h4 className="text-sm font-extrabold text-slate-900 dark:text-white">
+                      {currentDomain.name}
+                    </h4>
+                    <span className="text-[11px] font-medium text-slate-600 dark:text-slate-400">
+                      {currentDomain.metrics}
+                    </span>
                   </div>
                 </div>
 
-                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-200 leading-relaxed my-3 font-medium">
+                <p className="text-xs text-slate-600 dark:text-slate-200 leading-relaxed my-2 font-medium">
                   {currentDomain.tagline}
                 </p>
 
                 {/* Tech Pills */}
-                <div className="flex flex-wrap gap-1.5 pt-2">
+                <div className="flex flex-wrap gap-1 pt-1">
                   {currentDomain.technologies.map((tech, tIdx) => (
                     <span
                       key={tIdx}
-                      className="px-2.5 py-1 rounded-md text-xs font-mono font-bold bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700 shadow-xs transition-all hover:border-violet-400 hover:scale-105"
+                      className="px-2 py-0.5 rounded-md text-[11px] font-mono font-bold bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-all hover:border-violet-400 hover:scale-105"
                     >
                       {tech}
                     </span>
@@ -319,28 +314,28 @@ export default function Hero() {
               </div>
 
               {/* Footer Metrics Row */}
-              <div className="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800 grid grid-cols-3 gap-2 text-center">
-                <div className="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800">
-                  <div className="text-base sm:text-lg font-black text-violet-600 dark:text-violet-400">
+              <div className="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 grid grid-cols-3 gap-2 text-center">
+                <div className="p-2 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800">
+                  <div className="text-sm font-black text-violet-600 dark:text-violet-400">
                     4+
                   </div>
-                  <div className="text-[10px] font-mono uppercase text-slate-500 font-bold">
+                  <div className="text-[9px] font-mono uppercase text-slate-500 font-bold">
                     Real Systems
                   </div>
                 </div>
-                <div className="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800">
-                  <div className="text-base sm:text-lg font-black text-sky-600 dark:text-cyan-400">
+                <div className="p-2 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800">
+                  <div className="text-sm font-black text-sky-600 dark:text-cyan-400">
                     15+
                   </div>
-                  <div className="text-[10px] font-mono uppercase text-slate-500 font-bold">
+                  <div className="text-[9px] font-mono uppercase text-slate-500 font-bold">
                     Tech Stack
                   </div>
                 </div>
-                <div className="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800">
-                  <div className="text-base sm:text-lg font-black text-emerald-600 dark:text-emerald-400">
+                <div className="p-2 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800">
+                  <div className="text-sm font-black text-emerald-600 dark:text-emerald-400">
                     2026
                   </div>
-                  <div className="text-[10px] font-mono uppercase text-slate-500 font-bold">
+                  <div className="text-[9px] font-mono uppercase text-slate-500 font-bold">
                     MCA Alliance
                   </div>
                 </div>
