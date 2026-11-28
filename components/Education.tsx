@@ -5,7 +5,7 @@ export default function Education() {
   return (
     <section id="education" className="py-14 md:py-18 relative">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        
+
         {/* Section Header with compact spacing */}
         <div className="flex flex-col items-start mb-8 md:mb-10">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/20 text-xs sm:text-sm font-mono text-emerald-600 dark:text-emerald-400 mb-2.5 shadow-xs">
@@ -25,7 +25,7 @@ export default function Education() {
         <div className="relative border-l-2 border-slate-200 dark:border-slate-800 ml-3 sm:ml-4 pl-6 sm:pl-7 space-y-8">
           {educationList.map((edu, idx) => (
             <div key={idx} className="relative group">
-              
+
               {/* Timeline Indicator Dot */}
               <div className="absolute -left-[31px] sm:-left-[35px] top-1.5 w-3.5 h-3.5 rounded-full bg-white dark:bg-slate-950 border-2 border-emerald-500 group-hover:scale-125 transition-all" />
 

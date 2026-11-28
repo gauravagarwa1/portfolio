@@ -19,7 +19,7 @@ export default function Footer() {
     <footer className="border-t border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-950/70 backdrop-blur-xl relative z-10 transition-colors">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 md:py-12">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start justify-between">
-          
+
           {/* Brand Info */}
           <div className="md:col-span-5 space-y-2.5">
             <Link

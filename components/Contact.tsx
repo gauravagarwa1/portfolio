@@ -1,14 +1,14 @@
 "use client";
 
 import { useState } from "react";
-import { 
-  Mail, 
-  Send, 
-  Github, 
-  Linkedin, 
-  CheckCircle2, 
-  AlertCircle, 
-  Loader2, 
+import {
+  Mail,
+  Send,
+  Github,
+  Linkedin,
+  CheckCircle2,
+  AlertCircle,
+  Loader2,
   MessageSquare,
   Copy,
   Check
@@ -84,7 +84,7 @@ export default function Contact() {
   return (
     <section id="contact" className="py-14 md:py-18 relative">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        
+
         {/* Section Header with compact spacing */}
         <div className="flex flex-col items-start mb-8 md:mb-10">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-cyan-500/10 border border-cyan-500/20 text-xs sm:text-sm font-mono text-cyan-600 dark:text-cyan-400 mb-2.5 shadow-xs">
@@ -102,7 +102,7 @@ export default function Contact() {
 
         {/* Form and Contact Info Grid with balanced gap */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          
+
           {/* Left Column: Direct Contact Info */}
           <div className="lg:col-span-5 space-y-5">
             <div className="rounded-3xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800/90 p-5 sm:p-7 backdrop-blur-xl space-y-5 shadow-xs">
@@ -179,7 +179,7 @@ export default function Contact() {
           {/* Right Column: Interactive Contact Form */}
           <div className="lg:col-span-7">
             <div className="rounded-3xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800/90 p-5 sm:p-7 backdrop-blur-xl shadow-xs">
-              
+
               {status === "success" && (
                 <div className="mb-5 p-4 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 flex items-start gap-3 text-emerald-800 dark:text-emerald-300 text-sm">
                   <CheckCircle2 className="w-5 h-5 shrink-0 mt-0.5 text-emerald-600 dark:text-emerald-400" />
