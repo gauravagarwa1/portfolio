@@ -1,9 +1,9 @@
-import { 
-  GraduationCap, 
-  MapPin, 
-  Briefcase, 
-  CheckCircle, 
-  Building2, 
+import {
+  GraduationCap,
+  MapPin,
+  Briefcase,
+  CheckCircle,
+  Building2,
   Compass
 } from "lucide-react";
 
@@ -59,7 +59,7 @@ export default function About() {
   return (
     <section id="about" className="py-20 md:py-28 relative">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        
+
         {/* Section Heading */}
         <div className="flex flex-col items-start mb-12">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-violet-500/10 border border-violet-500/20 text-xs sm:text-sm font-mono text-violet-600 dark:text-violet-400 mb-3 shadow-sm">
@@ -74,7 +74,7 @@ export default function About() {
 
         {/* Content Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-          
+
           {/* Main Narrative */}
           <div className="lg:col-span-7 space-y-5 text-slate-700 dark:text-slate-300 text-base sm:text-lg leading-relaxed font-medium">
             <p className="p-5 rounded-3xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800/90 shadow-md transition-all hover:border-violet-500/50 hover:shadow-lg dark:hover:shadow-[0_0_20px_rgba(139,92,246,0.2)]">

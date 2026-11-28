@@ -1,10 +1,10 @@
 import { codingProfiles } from "@/data/codingProfiles";
-import { 
-  Github, 
-  Linkedin, 
-  Terminal, 
-  Code2, 
-  Brain, 
+import {
+  Github,
+  Linkedin,
+  Terminal,
+  Code2,
+  Brain,
   ExternalLink,
   Code
 } from "lucide-react";
@@ -21,7 +21,7 @@ export default function CodingProfiles() {
   return (
     <section id="coding-profiles" className="py-20 md:py-28 relative bg-slate-100/50 dark:bg-slate-950/40 transition-colors">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        
+
         {/* Section Header */}
         <div className="flex flex-col items-start mb-12">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-violet-500/10 border border-violet-500/20 text-xs sm:text-sm font-mono text-violet-600 dark:text-violet-400 mb-3 shadow-sm">

@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Gaurav Agarwal | Software Developer | Backend & Full-Stack Engineer",
   description:
-    "Portfolio of Gaurav Agarwal, MCA student at Alliance University, Bengaluru. Aspiring software developer passionate about backend engineering, full-stack systems, Java, Python, and scalable applications.",
+    "Portfolio of Gaurav Agarwal, MCA student at Alliance University, Bengaluru (Class of 2026). Aspiring software developer passionate about backend engineering, full-stack systems, Java, Python, and scalable applications.",
   keywords: [
     "Gaurav Agarwal",
     "Gaurav Agarwal Software Developer",
@@ -39,12 +39,12 @@ export const metadata: Metadata = {
     follow: true,
   },
   icons: {
-    icon: "/favicon.ico",
+    icon: "/favicon.svg",
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#090d16",
+  themeColor: "#0b0f19",
   width: "device-width",
   initialScale: 1,
 };
@@ -55,8 +55,24 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth dark">
-      <body className="font-sans antialiased bg-[#090d16] text-slate-100 selection:bg-violet-900 selection:text-white">
+    <html lang="en" className="scroll-smooth dark" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              try {
+                var saved = localStorage.getItem('theme');
+                if (saved === 'light') {
+                  document.documentElement.classList.remove('dark');
+                } else {
+                  document.documentElement.classList.add('dark');
+                }
+              } catch (e) {}
+            `,
+          }}
+        />
+      </head>
+      <body className="font-sans antialiased bg-[#fafafa] dark:bg-[#0b0f19] text-slate-900 dark:text-slate-100 min-h-screen selection:bg-violet-600 selection:text-white transition-colors duration-300">
         {children}
       </body>
     </html>

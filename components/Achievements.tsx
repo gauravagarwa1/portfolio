@@ -5,7 +5,7 @@ export default function Achievements() {
   return (
     <section id="achievements" className="py-20 md:py-28 relative">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        
+
         {/* Section Header */}
         <div className="flex flex-col items-start mb-12">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-amber-500/10 border border-amber-500/20 text-xs sm:text-sm font-mono text-amber-600 dark:text-amber-400 mb-3 shadow-sm">
