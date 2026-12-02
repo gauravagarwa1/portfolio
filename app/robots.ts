@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://gauravagarwal.dev/sitemap.xml",
+    sitemap: "https://gauravagarwa1.vercel.app/sitemap.xml",
   };
 }
