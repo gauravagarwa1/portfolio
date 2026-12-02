@@ -1,38 +1,46 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
+const siteUrl = "https://gauravagarwa1.vercel.app";
+
 export const metadata: Metadata = {
-  title: "Gaurav Agarwal | Software Developer | Backend & Full-Stack Engineer",
+  metadataBase: new URL(siteUrl),
+  title: "Gaurav Agarwal | Software Developer Portfolio",
   description:
-    "Portfolio of Gaurav Agarwal, MCA student at Alliance University, Bengaluru (Class of 2026). Aspiring software developer passionate about backend engineering, full-stack systems, Java, Python, and scalable applications.",
+    "Portfolio of Gaurav Agarwal, MCA student at Alliance University, Bengaluru. Explore full-stack prototypes, backend applications, data projects, and software development work.",
   keywords: [
     "Gaurav Agarwal",
     "Gaurav Agarwal Software Developer",
-    "Full Stack Developer Portfolio",
+    "Software Developer Portfolio",
+    "Full Stack Developer",
     "Backend Developer",
     "Java Developer",
     "Python Developer",
     "MCA Student Alliance University",
-    "Software Engineer Portfolio Bengaluru",
+    "Software Portfolio Bengaluru",
     "ReliefLink India",
-    "VerifAI"
+    "Project Phoenix",
+    "VerifAI",
   ],
   authors: [{ name: "Gaurav Agarwal", url: "https://github.com/gauravagarwa1" }],
   creator: "Gaurav Agarwal",
+  alternates: {
+    canonical: siteUrl,
+  },
   openGraph: {
     type: "website",
-    locale: "en_US",
-    url: "https://gauravagarwal.dev",
-    title: "Gaurav Agarwal | Software Developer | Backend & Full-Stack Engineer",
+    locale: "en_IN",
+    url: siteUrl,
+    title: "Gaurav Agarwal | Software Developer Portfolio",
     description:
-      "Explore the portfolio, projects, skills, and experience of Gaurav Agarwal — MCA student at Alliance University specializing in backend systems and full-stack software development.",
+      "Explore Gaurav Agarwal's projects, skills, education, and experience in software development.",
     siteName: "Gaurav Agarwal Portfolio",
   },
   twitter: {
     card: "summary_large_image",
     title: "Gaurav Agarwal | Software Developer",
     description:
-      "Building scalable solutions through code. Aspiring software developer specializing in backend and full-stack engineering.",
+      "Explore software projects, technical skills, and development work by Gaurav Agarwal.",
   },
   robots: {
     index: true,
