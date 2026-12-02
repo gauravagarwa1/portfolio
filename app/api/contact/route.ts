@@ -5,15 +5,10 @@ export async function POST(request: Request) {
     const body = await request.json();
     const { name, email, subject, message, botField } = body;
 
-    // Honeypot spam check
     if (botField) {
-      return NextResponse.json(
-        { error: "Spam detected." },
-        { status: 400 }
-      );
+      return NextResponse.json({ error: "Spam detected." }, { status: 400 });
     }
 
-    // Validation
     if (!name || typeof name !== "string" || name.trim().length < 2) {
       return NextResponse.json(
         { error: "Please provide a valid name (at least 2 characters)." },
@@ -43,22 +38,58 @@ export async function POST(request: Request) {
       );
     }
 
-    // In production, integrate EmailJS, Resend, or SendGrid using server-side env vars
-    // e.g. process.env.RESEND_API_KEY
-    console.log(`[Contact Form Received] From: ${name} <${email}> | Subject: ${subject}`);
-    console.log(`[Message Body]: ${message}`);
+    const apiKey = process.env.RESEND_API_KEY;
+    const receiver = process.env.CONTACT_RECEIVER_EMAIL;
+    const sender = process.env.CONTACT_FROM_EMAIL;
+
+    if (!apiKey || !receiver || !sender) {
+      return NextResponse.json(
+        {
+          error:
+            "Email delivery is not configured on this deployment yet. Please use the direct email link on this page.",
+        },
+        { status: 503 }
+      );
+    }
+
+    const providerResponse = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${apiKey}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        from: sender,
+        to: [receiver],
+        reply_to: email.trim(),
+        subject: `Portfolio contact: ${subject.trim()}`,
+        text: [
+          `Name: ${name.trim()}`,
+          `Email: ${email.trim()}`,
+          `Subject: ${subject.trim()}`,
+          "",
+          message.trim(),
+        ].join("\n"),
+      }),
+    });
+
+    if (!providerResponse.ok) {
+      const providerError = await providerResponse.text();
+      console.error("Email provider rejected portfolio contact:", providerError);
+      return NextResponse.json(
+        { error: "The email provider could not accept the message. Please use the direct email link." },
+        { status: 502 }
+      );
+    }
 
     return NextResponse.json(
-      {
-        success: true,
-        message: "Thank you for reaching out! Your message has been recorded and Gaurav will respond promptly.",
-      },
+      { success: true, message: "Your email was sent successfully." },
       { status: 200 }
     );
   } catch (error) {
     console.error("Error processing contact submission:", error);
     return NextResponse.json(
-      { error: "An unexpected error occurred while sending your message. Please try again or email directly." },
+      { error: "An unexpected error occurred. Please use the direct email link or try again." },
       { status: 500 }
     );
   }
