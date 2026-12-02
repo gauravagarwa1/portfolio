@@ -27,13 +27,4 @@ export const codingProfiles: CodingProfile[] = [
     category: "Professional",
     iconName: "Linkedin",
   },
-  {
-    platform: "HackerRank",
-    username: "5-Star Profile",
-    url: "https://www.hackerrank.com/profile/gauravagarwa1",
-    highlight: "Problem-Solving Practice",
-    description: "Programming and SQL practice profile. The five-star achievement is listed in the portfolio profile.",
-    category: "Competitive Programming",
-    iconName: "Terminal",
-  },
 ];
