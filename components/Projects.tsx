@@ -6,8 +6,6 @@ export default function Projects() {
   return (
     <section id="projects" className="py-14 md:py-18 relative">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        
-        {/* Section Header with compact spacing */}
         <div className="flex flex-col items-start mb-8 md:mb-10">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-purple-500/10 border border-purple-500/20 text-xs sm:text-sm font-mono text-purple-600 dark:text-purple-400 mb-2.5 shadow-xs">
             <FolderGit2 className="w-3.5 h-3.5" />
@@ -19,7 +17,7 @@ export default function Projects() {
                 Featured Projects
               </h2>
               <p className="text-slate-600 dark:text-slate-400 text-base sm:text-lg mt-1.5 max-w-2xl">
-                Production-ready systems, verified web applications, educational dashboards, and computer vision prototypes.
+                Full-stack prototypes, backend applications, learning analytics, and computer-vision experiments.
               </p>
             </div>
             <a
@@ -35,13 +33,11 @@ export default function Projects() {
           <div className="w-16 h-1 bg-gradient-to-r from-purple-500 to-cyan-400 rounded-full mt-2.5" />
         </div>
 
-        {/* Project Cards Grid with clean gap */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-7">
           {projects.map((project, idx) => (
             <ProjectCard key={project.slug} project={project} featuredIndex={idx} />
           ))}
         </div>
-
       </div>
     </section>
   );
