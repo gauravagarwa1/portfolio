@@ -184,8 +184,8 @@ export default function Contact() {
                 <div className="mb-5 p-4 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 flex items-start gap-3 text-emerald-800 dark:text-emerald-300 text-sm">
                   <CheckCircle2 className="w-5 h-5 shrink-0 mt-0.5 text-emerald-600 dark:text-emerald-400" />
                   <div>
-                    <div className="font-bold text-slate-900 dark:text-white">Message Dispatched Successfully!</div>
-                    <p className="mt-0.5">Thank you for getting in touch. I will review your message and reply promptly.</p>
+                    <div className="font-bold text-slate-900 dark:text-white">Email sent successfully</div>
+                    <p className="mt-0.5">Thank you for reaching out. Your message was sent to the portfolio contact inbox.</p>
                   </div>
                 </div>
               )}
