@@ -108,6 +108,22 @@ The portfolio describes the linked repositories as prototypes and coursework whe
 └── README.md
 ```
 
-## Screenshots
+## Browser screenshots
 
-Real browser screenshots will be committed under `docs/screenshots/` and linked here after the repository's screenshot capture job runs successfully. No synthetic UI mockup is presented as a browser capture.
+These are Chromium/Playwright captures from the running Next.js portfolio. They include the updated featured-project data and Project Phoenix case-study page.
+
+**Portfolio home**
+
+![Gaurav Agarwal portfolio home](docs/screenshots/01-portfolio-home.png)
+
+**Featured projects**
+
+![Portfolio featured projects](docs/screenshots/02-featured-projects.png)
+
+**Project Phoenix detail page**
+
+![Project Phoenix portfolio case study](docs/screenshots/03-project-phoenix-details.png)
+
+**Contact section**
+
+![Portfolio contact section](docs/screenshots/04-contact-section.png)
